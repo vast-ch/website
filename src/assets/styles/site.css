@@ -1184,6 +1184,12 @@ body {
   font-weight: inherit;
 }
 
+/* Inline code, like a file name, without the typography plugin's backticks. */
+.news-body :not(pre) > code::before,
+.news-body :not(pre) > code::after {
+  content: none;
+}
+
 /* The letter's header: Date, From, To, Subject. */
 .news-letter {
   margin: 0 0 var(--space-section);
